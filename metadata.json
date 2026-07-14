@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Games",
+  "description": "Professional Game Review & Rating App with Purple Neon Gamer UI, reviews, achievements, and statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
